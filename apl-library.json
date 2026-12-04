@@ -1,0 +1,20 @@
+{
+  "name": "py_money",
+  "package": "py-money",
+  "version": "1.0.0",
+  "title": "مكتبة py_money — مكتبة money للغة APL للغة APL",
+  "description": "مكتبة money للغة APL. كلمات عربية للغة APL تلف حزمة money.",
+  "entry": "py_money_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-money"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_money"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_money"
+}
